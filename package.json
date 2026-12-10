@@ -1,0 +1,19 @@
+{
+  "name": "harness-notes",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent Harness / Sandbox / Agent Infra 学习站，从 Tayhirro/Database 同步笔记",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "dev": "npm run sync && vitepress dev docs",
+    "build": "npm run sync && vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.5.0"
+  }
+}
