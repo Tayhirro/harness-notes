@@ -5,7 +5,7 @@ const VAULT = process.env.VAULT_DIR || 'vault';
 const OUT_DIR = 'docs/notes';
 const IMG_DIR = 'docs/public/images';
 const VAULT_REPO = 'Tayhirro/Database';
-const VAULT_BRANCH = 'main';
+const VAULT_BRANCH = 'master';
 const BLOB = `https://github.com/${VAULT_REPO}/blob/${VAULT_BRANCH}`;
 
 const PAGES = [
